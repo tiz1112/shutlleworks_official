@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 試作です。検索に載らないようにしています。公開するときは、次の1行を消します -->
+<meta name="robots" content="noindex">
+<title>相談する｜SHUTTLE WORKS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;900&amp;family=Zen+Kaku+Gothic+Antique:wght@500;700;900&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="root">
+<div class="mimi" aria-hidden="true"></div>
+<div class="ito" aria-hidden="true"></div>
+<div class="mimi-name" aria-hidden="true">SHUTTLE WORKS</div>
+<header class="hd">
+<a class="logo" href="index.html">SHUTTLE WORKS</a>
+<nav class="nav" aria-label="メニュー">
+<a class="u" href="kiji.html">生地</a>
+<a class="u" href="tsukuru.html">つくる</a>
+<a class="u" href="erabu.html">選ぶ</a>
+<a class="u" href="jirei.html">事例</a>
+<a class="u" href="yomimono.html">読みもの</a>
+<a class="u" href="kaisha.html">会社</a>
+<a class="btn" href="soudan.html" aria-current="page" style="padding: 8px 22px">相談する</a>
+</nav>
+</header>
+
+<main>
+<section class="dan">
+<p class="tate ichi">相談</p>
+<div class="naka" style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px 72px">
+<div style="flex: 999 1 420px; min-width: 0; max-width: 600px">
+<h1 class="oo">用件を一つ、<br>選んでください。</h1>
+
+<div id="form-area">
+<form id="soudan-form" style="margin-top: 32px; display: flex; flex-direction: column; gap: 24px">
+<fieldset style="margin: 0; padding: 0; border: 0; min-width: 0">
+<legend class="lab" style="padding: 0">用件</legend>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<button type="button" class="erabi" data-pick="mihon" aria-pressed="false" style="text-align: left">見本がほしい</button>
+<button type="button" class="erabi" data-pick="mitsumori" aria-pressed="true" style="text-align: left">見積もりがほしい</button>
+<button type="button" class="erabi" data-pick="kantei" aria-pressed="false" style="text-align: left">いまの制服を見てほしい（生地鑑定）</button>
+<button type="button" class="erabi" data-pick="shiryo" aria-pressed="false" style="text-align: left">資料がほしい</button>
+</div>
+</fieldset>
+<p aria-live="polite" style="margin: 0; font-weight: 700" id="lead">型や枚数が決まっていなくても、送れます。</p>
+<div><label class="lab" for="f-kaisha">会社名（必須）</label><input class="ran" id="f-kaisha" name="organization" autocomplete="organization" required></div>
+<div><label class="lab" for="f-namae">お名前（必須）</label><input class="ran" id="f-namae" name="name" autocomplete="name" required></div>
+<div><label class="lab" for="f-mail">メールアドレス（必須）</label><input class="ran" id="f-mail" type="email" name="email" autocomplete="email" required><p class="sub" style="margin-top: 6px">お返事はメールでお送りします。</p></div>
+
+<div class="kumi" data-kind="mihon" hidden>
+<div><label class="lab" for="f-jusho">送り先の住所（必須）</label><input class="ran" id="f-jusho" name="address" autocomplete="street-address" required></div>
+<div><label class="lab" for="f-ki">気になる型や生地（任意）</label><input class="ran" id="f-ki" name="interest"><p class="sub" style="margin-top: 6px">例：ESSENTIAL ZIP BLOUSON の生地</p></div>
+</div>
+
+<div class="kumi" data-kind="mitsumori">
+<div><label class="lab" for="f-kata">型（任意）</label><select class="ran" id="f-kata" name="model"><option>まだ決まっていない</option><option>ESSENTIAL ZIP BLOUSON</option><option>ほかの型（相談して決める）</option><option>ゼロからつくりたい</option></select></div>
+<div><label class="lab" for="f-maisu">枚数（任意）</label><input class="ran" id="f-maisu" name="quantity" type="number" inputmode="numeric" min="1" style="max-width: 200px"><p class="sub" style="margin-top: 6px">だいたいの数で構いません。30枚からつくれます。</p></div>
+<div><label class="lab" for="f-nouki">いつまでに必要ですか（任意）</label><input class="ran" id="f-nouki" name="deadline"><p class="sub" style="margin-top: 6px">例：来年4月の入社式まで</p></div>
+</div>
+
+<div class="kumi" data-kind="kantei" hidden>
+<div><label class="lab" for="f-gyoshu">業種（任意）</label><input class="ran" id="f-gyoshu" name="industry"></div>
+<div><label class="lab" for="f-komari">いまの制服で困っていること（任意）</label><textarea class="ran" id="f-komari" name="trouble"></textarea><p class="sub" style="margin-top: 6px">例：しわが取れない。夏に暑い。色があせる。</p></div>
+<p style="margin: 0">制服の送り先と返し方は、申し込みのあとメールでご案内します。<span class="sub">[送料をどちらが持つか：先方に確認]</span></p>
+</div>
+
+<div>
+<button class="btn" type="submit" id="send-label">見積もりを頼む</button>
+<p class="sub" style="margin-top: 10px">[返事までの日数：先方に確認して、ここに書く]</p>
+</div>
+</form>
+</div>
+
+<div id="done-area" hidden>
+<div role="status" style="margin-top: 32px; background: #FFFFFF; border-top: 4px solid #14182B; padding: 24px 24px 28px">
+<p class="chu">受け付けました。</p>
+<p style="margin: 12px 0 0">担当からメールでお返事します。<span class="sub">[返事までの日数：先方に確認]</span></p>
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; font-weight: 700">
+<a class="btn" href="index.html">トップへ戻る</a>
+<button type="button" class="erabi" id="reset">もう一件送る</button>
+</div>
+</div>
+</div>
+</div>
+
+<aside aria-label="相談の前に" style="flex: 1 1 280px; max-width: 400px; min-width: 0">
+<p class="chu" style="font-size: 20px">相談の前に</p>
+<dl class="hyo" style="margin-top: 14px">
+<dt>相談</dt><dd>無料</dd>
+<dt>最小の数</dt><dd>30着</dd>
+<dt>納期</dt><dd>型から選ぶ：最短3か月<br>ゼロからつくる：最短6か月</dd>
+<dt>価格の目安</dt><dd>1枚 ¥4,500〜32,000<br><span style="font-weight: 500">型から選ぶ場合。枚数で変わります</span></dd>
+</dl>
+<p style="margin: 20px 0 0; display: flex; flex-direction: column; font-weight: 700">
+<a class="u" href="erabu.html" style="padding: 8px 0">51の型と価格を見る</a>
+<a class="u" href="tsukuru.html" style="padding: 8px 0">よくある質問を見る</a>
+</p>
+</aside>
+</div>
+</section>
+</main>
+
+<footer class="ft">
+<div>
+<div style="font-weight: 900; font-size: 18px; letter-spacing: 0.08em">SHUTTLE WORKS</div>
+<div style="margin-top: 8px">SHUTTLE WORKS株式会社<br>東京都渋谷区代々木2-27-5</div>
+<div class="sub" style="margin-top: 8px">© 2025 SHUTTLE WORKS Inc.</div>
+</div>
+<nav aria-label="フッター">
+<a class="u" href="kiji.html">生地</a>
+<a class="u" href="tsukuru.html">つくる</a>
+<a class="u" href="erabu.html">選ぶ</a>
+<a class="u" href="jirei.html">事例</a>
+<a class="u" href="yomimono.html">読みもの</a>
+<a class="u" href="kaisha.html">会社</a>
+<a class="u" href="soudan.html">相談する</a>
+</nav>
+</footer>
+</div>
+<script src="js/site.js"></script>
+</body>
+</html>

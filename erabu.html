@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 試作です。検索に載らないようにしています。公開するときは、次の1行を消します -->
+<meta name="robots" content="noindex">
+<title>選ぶ｜SHUTTLE WORKS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;900&amp;family=Zen+Kaku+Gothic+Antique:wght@500;700;900&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="root">
+<div class="mimi" aria-hidden="true"></div>
+<div class="ito" aria-hidden="true"></div>
+<div class="mimi-name" aria-hidden="true">SHUTTLE WORKS</div>
+<header class="hd">
+<a class="logo" href="index.html">SHUTTLE WORKS</a>
+<nav class="nav" aria-label="メニュー">
+<a class="u" href="kiji.html">生地</a>
+<a class="u" href="tsukuru.html">つくる</a>
+<a class="u" href="erabu.html" aria-current="page">選ぶ</a>
+<a class="u" href="jirei.html">事例</a>
+<a class="u" href="yomimono.html">読みもの</a>
+<a class="u" href="kaisha.html">会社</a>
+<a class="btn" href="soudan.html" style="padding: 8px 22px">相談する</a>
+</nav>
+</header>
+
+<main>
+<section class="dan" style="padding-bottom: 56px">
+<h1 class="tate ichi">選ぶ</h1>
+<div class="naka">
+<p class="oo">51の型から選んで、<br>色や素材を変えられます。</p>
+<p style="margin: 20px 0 0; max-width: 36em">30着から、最短3か月。見本の服をお貸しするので、実物を見てから決められます。</p>
+</div>
+</section>
+
+<section class="dan kami" style="padding-top: 48px; padding-bottom: 48px">
+<h2 class="tate">条件</h2>
+<div class="naka" style="display: flex; flex-wrap: wrap; gap: 28px 64px">
+<fieldset style="margin: 0; padding: 0; border: 0; min-width: 0">
+<legend style="padding: 0; margin-bottom: 10px; font-weight: 700">何枚つくりますか</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="erabi" data-tier="0" aria-pressed="true">30〜50枚</button>
+<button type="button" class="erabi" data-tier="1" aria-pressed="false">51〜100枚</button>
+<button type="button" class="erabi" data-tier="2" aria-pressed="false">101〜300枚</button>
+</div>
+</fieldset>
+<fieldset style="margin: 0; padding: 0; border: 0; min-width: 0">
+<legend style="padding: 0; margin-bottom: 10px; font-weight: 700">種類</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="erabi" data-cat="all" aria-pressed="true">すべて 51</button>
+<button type="button" class="erabi" data-cat="O" aria-pressed="false">アウター 22</button>
+<button type="button" class="erabi" data-cat="T" aria-pressed="false">トップス 14</button>
+<button type="button" class="erabi" data-cat="B" aria-pressed="false">ボトムス 13</button>
+<button type="button" class="erabi" data-cat="G" aria-pressed="false">小物 2</button>
+</div>
+</fieldset>
+</div>
+</section>
+
+<section class="dan" style="padding-top: 64px">
+<h2 class="tate">型</h2>
+<div class="naka">
+<p aria-live="polite" style="margin: 0 0 20px; font-weight: 700" id="count">51型を表示しています。30〜50枚つくるときの価格です。</p>
+<p class="seisaku" style="margin: 0 0 32px"><b>制作メモ：商品写真</b>51型すべて、同じ決まりで撮る。1枚目は、人が着た正面にする（平置きやハンガーにしない）。背景は明るい灰の無地。アウターとトップスは頭から膝上まで、ボトムスは腰から足元まで。モデルは社員2〜3人で回し、身長と着ているサイズを詳細ページに書く。服は人が着た写真が判断の鍵になる、という調査（Baymard）に合わせた決まりです。</p>
+<ul id="kata-list" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 44px 24px">
+<li data-cat="O" data-p="32000,24000,12000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">LEVEL7 PADDING JACKET</div>
+<div class="sub">アウター　MODI-WWBL001</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥32,000</div>
+<div class="sub">¥12,000〜32,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="28000,20000,10000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">LEVEL7 PADDING VEST</div>
+<div class="sub">アウター　MODI-WWBL002</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥28,000</div>
+<div class="sub">¥10,000〜28,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="24000,16000,9000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">LEVEL7 LIGHT JACKET</div>
+<div class="sub">アウター　MODI-WWBL003</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥24,000</div>
+<div class="sub">¥9,000〜24,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="22000,16000,9000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">MEETING JACKET</div>
+<div class="sub">アウター　MODI-WWJK004</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥22,000</div>
+<div class="sub">¥9,000〜22,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="22000,16000,9000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">WORKERS FLIGHT JACKET</div>
+<div class="sub">アウター　MODI-WWBL004</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥22,000</div>
+<div class="sub">¥9,000〜22,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="20000,14000,8000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">FIELD COACH JACKET</div>
+<div class="sub">アウター　MODI-WWBL005</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥20,000</div>
+<div class="sub">¥8,000〜20,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="20000,14000,8000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">TRANSPORT WORK JACKET</div>
+<div class="sub">アウター　MODI-WWBL006</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥20,000</div>
+<div class="sub">¥8,000〜20,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="18000,12000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ESSENTIAL ZIP BLOUSON</div>
+<div class="sub">アウター　MODI-WWBL011</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥18,000</div>
+<div class="sub">¥7,000〜18,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="18000,12000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">WVC JACKET（WORKERS VEHICLE CREW）</div>
+<div class="sub">アウター　MODI-WWBL012</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥18,000</div>
+<div class="sub">¥7,000〜18,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="18000,12000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ESSENTIAL COACH JACKET</div>
+<div class="sub">アウター　MODI-WWBL013</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥18,000</div>
+<div class="sub">¥7,000〜18,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="18000,12000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ESSENTIAL HARRINGTON JACKET</div>
+<div class="sub">アウター　MODI-WWBL014</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥18,000</div>
+<div class="sub">¥7,000〜18,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="18000,12000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ESSENTIAL UTILITY TRACKTOP</div>
+<div class="sub">アウター　MODI-WWBL015</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥18,000</div>
+<div class="sub">¥7,000〜18,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="22000,16000,8000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">TRADITIONAL TRACKER JACKET</div>
+<div class="sub">アウター　MODI-WWBL016</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥22,000</div>
+<div class="sub">¥8,000〜22,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="24000,18000,9000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">MIL MECHANIC JACKET</div>
+<div class="sub">アウター　MODI-WWBL017</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥24,000</div>
+<div class="sub">¥9,000〜24,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="25000,22000,14000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">TAILORED JACKET</div>
+<div class="sub">アウター　MODI-SLJK001</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥25,000</div>
+<div class="sub">¥14,000〜25,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="25000,22000,14000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">EASY TAILORED JACKET</div>
+<div class="sub">アウター　MODI-SLJK002</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥25,000</div>
+<div class="sub">¥14,000〜25,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="25000,22000,14000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">NON COLLAR JACKET</div>
+<div class="sub">アウター　MODI-SLJK003</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥25,000</div>
+<div class="sub">¥14,000〜25,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="25000,22000,14000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">TAILORED JACKET（CASUAL）</div>
+<div class="sub">アウター　MODI-SLJK006</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥25,000</div>
+<div class="sub">¥14,000〜25,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="22000,18000,12000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">NON COLLAR JACKET（CASUAL）</div>
+<div class="sub">アウター　MODI-SLJK008</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥22,000</div>
+<div class="sub">¥12,000〜22,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="22000,18000,12000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">NON COLLAR MINIMAL JACKET（CASUAL）</div>
+<div class="sub">アウター　MODI-SLJK009</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥22,000</div>
+<div class="sub">¥12,000〜22,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="18000,12000,8000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">MINIMAL VEST</div>
+<div class="sub">アウター　MODI-SLVS001</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥18,000</div>
+<div class="sub">¥8,000〜18,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="O" data-p="22000,18000,12000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">“WA” MODERN JACKET</div>
+<div class="sub">アウター　MODI-SLJK005</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥22,000</div>
+<div class="sub">¥12,000〜22,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="15000,9000,6500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">UTILITY SHIRTS LS</div>
+<div class="sub">トップス　MODI-WWSH001</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥15,000</div>
+<div class="sub">¥6,500〜15,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="14000,9000,5500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">UTILITY SHIRTS SH</div>
+<div class="sub">トップス　MODI-WWSH002</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥14,000</div>
+<div class="sub">¥5,500〜14,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="14000,8000,5500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">UTILITY POLO SH</div>
+<div class="sub">トップス　MODI-WWSH003</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥14,000</div>
+<div class="sub">¥5,500〜14,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="8000,6000,5000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ESSENTIAL POLO SH</div>
+<div class="sub">トップス　MODI-WWSH004</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥8,000</div>
+<div class="sub">¥5,000〜8,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="8000,6000,5000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ESSENTIAL POLO SH（button）</div>
+<div class="sub">トップス　MODI-WWSH005</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥8,000</div>
+<div class="sub">¥5,000〜8,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="14000,8000,5500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ESSENTIAL POLO L/SH（button）</div>
+<div class="sub">トップス　MODI-WWSH008</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥14,000</div>
+<div class="sub">¥5,500〜14,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="16000,12000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ROUND COLLAR LONG SLEEVE SHIRT</div>
+<div class="sub">トップス　MODI-SLSH001</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥7,000〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="16000,11000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">B.D LONG SLEEVE SHIRT</div>
+<div class="sub">トップス　MODI-SLSH002</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥7,000〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="16000,11000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">BAND COLLAR LONG SLEEVE SHIRT</div>
+<div class="sub">トップス　MODI-SLSH003</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥7,000〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="15000,10000,6000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ROUND COLLAR SHORT SLEEVE SHIRT</div>
+<div class="sub">トップス　MODI-SLSH004</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥15,000</div>
+<div class="sub">¥6,000〜15,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="16000,11000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">LONG SLEEVE SHIRT</div>
+<div class="sub">トップス　MODI-SLSH008</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥7,000〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="16000,11000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">BAND COLLAR LONG SLEEVE SHIRT（CASUAL）</div>
+<div class="sub">トップス　MODI-SLSH009</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥7,000〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="15000,10000,6000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">SHORT SLEEVE SHIRT（CASUAL）</div>
+<div class="sub">トップス　MODI-SLSH010</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥15,000</div>
+<div class="sub">¥6,000〜15,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="T" data-p="15000,10000,6000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">BAND COLLAR SHORT SLEEVE SHIRT（CASUAL）</div>
+<div class="sub">トップス　MODI-SLSH011</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥15,000</div>
+<div class="sub">¥6,000〜15,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="14000,9000,6500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">MEETING PANTS</div>
+<div class="sub">ボトムス　MODI-WWPT001</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥14,000</div>
+<div class="sub">¥6,500〜14,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="15000,9500,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">TRANSPORT WORK PANTS</div>
+<div class="sub">ボトムス　MODI-WWPT002</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥15,000</div>
+<div class="sub">¥7,000〜15,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="15000,9500,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">FIELD CARGO PANTS</div>
+<div class="sub">ボトムス　MODI-WWPT003</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥15,000</div>
+<div class="sub">¥7,000〜15,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="15000,9500,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">ESSENTIAL TRACK PANTS</div>
+<div class="sub">ボトムス　MODI-WWPT004</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥15,000</div>
+<div class="sub">¥7,000〜15,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="11000,7500,6000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">WEBBING BELT PANTS</div>
+<div class="sub">ボトムス　MODI-WWPT007</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥11,000</div>
+<div class="sub">¥6,000〜11,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="13000,8500,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">WEBBING BELT CARGO PANTS</div>
+<div class="sub">ボトムス　MODI-WWPT008</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥13,000</div>
+<div class="sub">¥7,000〜13,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="18000,9000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">MIL MECHANIC PANTS</div>
+<div class="sub">ボトムス　MODI-WWPT009</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥18,000</div>
+<div class="sub">¥7,000〜18,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="11000,9000,7000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">MIL BASIC EASY TROUSERS</div>
+<div class="sub">ボトムス　MODI-WWPT010</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥11,000</div>
+<div class="sub">¥7,000〜11,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="16000,9000,6500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">SMART FIT TAPERED PANTS</div>
+<div class="sub">ボトムス　MODI-SLPT001</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥6,500〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="16000,9000,6500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">SMART FIT TAPERED PANTS（CASUAL）</div>
+<div class="sub">ボトムス　MODI-SLPT004</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥6,500〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="16000,9000,6500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">WIDE FIT TAPERED PANTS</div>
+<div class="sub">ボトムス　MODI-SLPT002</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥6,500〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="16000,9000,6500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">2PLEATS WIDE FIT EASY</div>
+<div class="sub">ボトムス　MODI-SLPT003</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥6,500〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="B" data-p="16000,9000,6500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">WIDE FIT CURVED TAPERED</div>
+<div class="sub">ボトムス　MODI-SLPT005</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥16,000</div>
+<div class="sub">¥6,500〜16,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="G" data-p="9000,7000,5000"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">WORK APRON</div>
+<div class="sub">小物　MODI-SLAP001</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥9,000</div>
+<div class="sub">¥5,000〜9,000（枚数で変わります）</div>
+</a></li>
+<li data-cat="G" data-p="7000,5500,4500"><a href="kata.html" style="display: block; text-decoration: none">
+<div class="kari" style="aspect-ratio: 1 / 1">[商品写真]</div>
+<div style="margin-top: 12px; font-size: 15px; font-weight: 700; line-height: 1.5">STANDARD SALON APRON</div>
+<div class="sub">小物　MODI-SLAP002</div>
+<div data-nedan style="margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4">1枚 ¥7,000</div>
+<div class="sub">¥4,500〜7,000（枚数で変わります）</div>
+</a></li>
+</ul>
+<p class="sub" style="margin-top: 40px">価格は1枚あたり、税込の参考価格です。仕様と加工の内容で変わります。</p>
+</div>
+</section>
+
+<section class="dan kon">
+<h2 class="tate">相談</h2>
+<div class="naka">
+<p class="oo">型が決まっていなくても、<br>相談できます。</p>
+<p style="margin: 24px 0 0; max-width: 36em">人数と使う場面を教えてください。合う型と、枚数に応じた価格をお返しします。</p>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; font-weight: 700">
+<a class="btn" href="soudan.html">見積もりを頼む</a>
+<a class="u" href="soudan.html" style="padding: 10px 0">見本の服を借りる</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="ft">
+<div>
+<div style="font-weight: 900; font-size: 18px; letter-spacing: 0.08em">SHUTTLE WORKS</div>
+<div style="margin-top: 8px">SHUTTLE WORKS株式会社<br>東京都渋谷区代々木2-27-5</div>
+<div class="sub" style="margin-top: 8px">© 2025 SHUTTLE WORKS Inc.</div>
+</div>
+<nav aria-label="フッター">
+<a class="u" href="kiji.html">生地</a>
+<a class="u" href="tsukuru.html">つくる</a>
+<a class="u" href="erabu.html">選ぶ</a>
+<a class="u" href="jirei.html">事例</a>
+<a class="u" href="yomimono.html">読みもの</a>
+<a class="u" href="kaisha.html">会社</a>
+<a class="u" href="soudan.html">相談する</a>
+</nav>
+</footer>
+</div>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+/* SHUTTLE WORKS サイト試作：全ページ共通の決まり（色・文字・耳・段・票） */
+body{margin:0;background:#F3F4F5}
+.root{position:relative;padding-left:56px;background:#F3F4F5;color:#14182B;font-family:'Libre Franklin','Zen Kaku Gothic Antique','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;font-weight:500;font-size:16px;line-height:1.9;font-feature-settings:'tnum'}
+.root a{color:#14182B}
+.root a:hover{color:#C4262E}
+.root button,.root input,.root select,.root textarea{font:inherit;color:inherit}
+.root button{cursor:pointer}
+.root :focus-visible{outline:3px solid #C4262E;outline-offset:3px}
+
+/* 耳（左端の白い帯と赤い糸） */
+.mimi{position:absolute;left:0;top:0;bottom:0;width:56px;background:#FFFFFF}
+.ito{position:absolute;left:40px;top:0;bottom:0;width:3px;background:#C4262E;transform-origin:top;animation:ito linear both;animation-timeline:scroll(root)}
+@keyframes ito{from{transform:scaleY(.06)}to{transform:scaleY(1)}}
+.mimi-name{position:absolute;left:12px;top:28px;writing-mode:vertical-rl;font-size:12px;font-weight:700;letter-spacing:.32em;line-height:1}
+
+/* 頭と足 */
+.hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 32px;padding:20px 40px}
+.logo{font-weight:900;font-size:20px;letter-spacing:.08em;text-decoration:none;padding:8px 0}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;font-weight:700;font-size:15px}
+.nav a{text-decoration:none;padding:10px 0}
+.nav a[aria-current]{text-decoration:underline;text-decoration-color:#C4262E;text-decoration-thickness:3px;text-underline-offset:10px}
+.pan{margin:0;padding:12px 40px 0;font-size:13px;color:#585D6C}
+.ft{padding:56px 40px 72px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px 64px;font-size:14px;line-height:1.8}
+.ft nav{display:flex;flex-wrap:wrap;align-content:flex-start;gap:0 28px;font-weight:700}
+.ft nav a{padding:10px 0}
+
+/* 段（左に縦書きの見出し、右に横書きの中身） */
+.dan{display:flex;gap:40px;padding:104px 40px}
+.kami{background:#FFFFFF}
+.kon{background:#14182B;color:#F3F4F5}
+.root .kon a{color:#F3F4F5}
+.root .kon a:hover{color:#FFFFFF}
+.tate{margin:0;flex:0 0 auto;writing-mode:vertical-rl;font-size:28px;font-weight:900;letter-spacing:.2em;line-height:1}
+.tate.ichi{font-size:44px}
+.naka{flex:1 1 0;min-width:0}
+.oo{margin:0;font-size:44px;font-weight:900;line-height:1.4}
+.chu{margin:0;font-size:24px;font-weight:900;line-height:1.5}
+.sub{margin:0;font-size:13px;color:#585D6C;line-height:1.7}
+.kon .sub{color:#C9CCD4}
+
+/* 票と表 */
+.hyo{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);font-size:14px;line-height:1.6;border-top:3px solid #14182B}
+.hyo dt{padding:9px 24px 9px 0;color:#585D6C;border-bottom:1px solid #C9CCD4;white-space:nowrap}
+.hyo dd{margin:0;padding:9px 0;font-weight:700;border-bottom:1px solid #C9CCD4}
+.omote{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;text-align:right}
+.omote th,.omote td{padding:10px 20px 10px 0;border-bottom:1px solid #C9CCD4}
+.omote thead th{font-size:13px;font-weight:500;color:#585D6C;border-bottom:3px solid #14182B}
+.omote th:first-child,.omote td:first-child{text-align:left}
+
+/* 押す所 */
+.u:hover{text-decoration-thickness:3px}
+.btn{display:inline-block;box-sizing:border-box;background:#14182B;padding:12px 32px;border:0;font-weight:700;line-height:1.9;text-decoration:none;text-align:center}
+.root .btn{color:#FFFFFF}
+.root .btn:hover{background:#C4262E;color:#FFFFFF}
+.root .kon .btn{background:#FFFFFF;color:#14182B}
+.root .kon .btn:hover{background:#C4262E;color:#FFFFFF}
+.erabi{min-height:44px;padding:8px 18px;background:#FFFFFF;border:2px solid #14182B;font-weight:700;line-height:1.5}
+.root .erabi[aria-pressed="true"]{background:#14182B;color:#FFFFFF}
+.lab{display:block;margin-bottom:6px;font-weight:700}
+.ran{display:block;width:100%;box-sizing:border-box;min-height:48px;padding:8px 12px;border:2px solid #14182B;background:#FFFFFF}
+textarea.ran{min-height:128px;line-height:1.7}
+
+/* 写真や動画がまだ無い所の、仮の枠。中の .memo が「何を入れるか」の制作メモ */
+.kari{box-sizing:border-box;background:#C9CCD4;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font-size:14px;font-weight:700;line-height:1.6}
+.kari p{margin:0;max-width:32em}
+.memo{display:block;margin-top:6px;font-size:13px;font-weight:500;line-height:1.7;text-align:left}
+.seisaku{box-sizing:border-box;max-width:60em;border:2px dashed #585D6C;padding:14px 18px;font-size:13px;line-height:1.8}
+.seisaku b{display:block}
+
+/* 色見本のボタン（中の布だけに色をかけ、枠は変えない） */
+.iro{width:56px;height:56px;padding:0;background:#FFFFFF;border:3px solid #FFFFFF;outline:1px solid #14182B}
+.root .iro[aria-pressed="true"]{border-color:#C4262E}
+.iro span{display:block;width:100%;height:100%;background-size:104px 104px}
+
+@media (prefers-reduced-motion:reduce){.ito{animation:none}}
+@media (max-width:720px){
+.root{padding-left:28px}.mimi{width:28px}.ito{left:19px}.mimi-name{display:none}
+.hd{padding:16px}.pan{padding:8px 16px 0}.dan{padding:56px 16px;gap:20px}
+.tate.ichi{font-size:30px}.oo{font-size:28px}.ft{padding:40px 16px 56px}
+}
+
+/* ここから下は、HTML に書き出すときに足した分 */
+.kiji{background-image:url(../img/kiji.jpg)}
+[hidden]{display:none!important}
+.kumi{display:flex;flex-direction:column;gap:24px}

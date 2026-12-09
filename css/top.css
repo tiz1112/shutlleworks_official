@@ -1,0 +1,24 @@
+/* SHUTTLE WORKS サイト試作：トップページだけの CSS */
+body{margin:0;background:#F3F4F5}
+a{color:#14182B}a:hover{color:#C4262E}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #C4262E;outline-offset:3px}
+.kiji{background-image:url(../img/kiji.jpg)}
+@keyframes ori{to{transform:scaleX(0)}}
+.ori{animation:ori .2s linear both}
+@keyframes deru{from{opacity:0}to{opacity:1}}
+.hata{animation:deru .25s linear .76s both}
+@keyframes ito{from{transform:scaleY(.06)}to{transform:scaleY(1)}}
+.ito{transform-origin:top;animation:ito linear both;animation-timeline:scroll(root)}
+.u:hover{text-decoration-thickness:3px}
+.btn:hover{background:#C4262E!important;color:#FFFFFF!important}
+.w:hover{color:#FFFFFF}
+@media (prefers-reduced-motion:reduce){.ori{animation:none;transform:scaleX(0)}.hata,.ito{animation:none}}
+@media (max-width:720px){.root{padding-left:28px!important}.mimi{width:28px!important}.ito{left:19px!important}.mimi-name{display:none}.hata{font-size:44px!important}.dan{padding:56px 16px!important;gap:20px!important}.oo{font-size:28px!important}}
+
+/* ここから下は、HTML に書き出すときに足した分 */
+/* 織り上がりは最初の1回だけ。2回目からは js/site.js が body に sumi を付けて止める */
+.sumi .ori{animation:none;transform:scaleX(0)}
+.sumi .hata{animation:none}
+/* スマホ幅では、目盛りの札を「見本をめくる」の札の上へ逃がす */
+@media (max-width:720px){.tag-scale{bottom:92px!important}}
